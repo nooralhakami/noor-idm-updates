@@ -1,17 +1,17 @@
 {
   "android": {
-    "version_code": 2,
-    "version_name": "1.1.0",
+    "version_code": 3,
+    "version_name": "1.1.1",
     "min_version_code": 2,
-    "url": "https://github.com/nooralhakami/noor-idm-updates/releases/download/v1.1.0/NOOR-IDM-Android.apk",
-    "sha256": "cb269bf3b16a29ee99d2d7140fe722e009c6ad93e014c3ac470d9fef33263778",
-    "notes": "• التحديث من داخل التطبيق.\n• رسالة واضحة لفيديوهات تيك توك المقيدة بالعمر.\n• حجم كل فيديو وصورته في قوائم تشغيل يوتيوب."
+    "url": "https://github.com/nooralhakami/noor-idm-updates/releases/download/v1.1.1/NOOR-IDM-Android.apk",
+    "sha256": "770da74b1d13442865b2ba9f5f5bd8fcde718d9ac91bd2320e8a175f17cf90fb",
+    "notes": "• زر «البحث عن تحديثات» و«مشاركة التطبيق» في الإعدادات.\n• إصلاح تعارض عند الضغط على التحديث مرتين (الماك)."
   },
   "mac": {
-    "version": "1.1.0",
+    "version": "1.1.1",
     "min_version": "0.0.0",
-    "url": "https://github.com/nooralhakami/noor-idm-updates/releases/download/mac-v1.1.0/NOOR-IDM-mac.zip",
-    "sha256": "8eac58d109f994794fd628fa9b341e28b889a82a156854d23e85da3a71fc9c14",
-    "notes": "• التحديث من داخل التطبيق.\n• حجم كل فيديو وصورته في قوائم تشغيل يوتيوب."
+    "url": "https://github.com/nooralhakami/noor-idm-updates/releases/download/v1.1.1/NOOR-IDM-mac.zip",
+    "sha256": "b8b53541f36a1c4c730f92c17446b7a9b28989f3928b2532ccb11a4ce5cf5349",
+    "notes": "• زر «البحث عن تحديثات» و«مشاركة التطبيق» في الإعدادات.\n• إصلاح تعارض عند الضغط على التحديث مرتين (الماك)."
   }
 }
