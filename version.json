@@ -13,5 +13,12 @@
     "url": "https://github.com/nooralhakami/noor-idm-updates/releases/download/v1.1.1/NOOR-IDM-mac.zip",
     "sha256": "b8b53541f36a1c4c730f92c17446b7a9b28989f3928b2532ccb11a4ce5cf5349",
     "notes": "• زر «البحث عن تحديثات» و«مشاركة التطبيق» في الإعدادات.\n• إصلاح تعارض عند الضغط على التحديث مرتين (الماك)."
+  },
+  "windows": {
+    "version": "1.1.1",
+    "min_version": "0.0.0",
+    "url": "https://github.com/nooralhakami/noor-idm-updates/releases/download/v1.1.1/NOOR-IDM-Windows-Setup.exe",
+    "sha256": "f3b5ec6741e409074c3ad3fca4084b4a0b930906e0172eb660d898bed075ddfb",
+    "notes": "• أول نسخة للويندوز: مثبّت بالعربية بلا صلاحيات مدير، ومعه yt-dlp وffmpeg.\n• البحث عن تحديثات ومشاركة التطبيق من الإعدادات."
   }
 }
