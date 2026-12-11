@@ -8,11 +8,11 @@
     "notes": "• زر «البحث عن تحديثات» و«مشاركة التطبيق» في الإعدادات.\n• إصلاح تعارض عند الضغط على التحديث مرتين (الماك)."
   },
   "mac": {
-    "version": "1.1.1",
+    "version": "1.1.2",
     "min_version": "0.0.0",
-    "url": "https://github.com/nooralhakami/noor-idm-updates/releases/download/v1.1.1/NOOR-IDM-mac.zip",
-    "sha256": "b8b53541f36a1c4c730f92c17446b7a9b28989f3928b2532ccb11a4ce5cf5349",
-    "notes": "• زر «البحث عن تحديثات» و«مشاركة التطبيق» في الإعدادات.\n• إصلاح تعارض عند الضغط على التحديث مرتين (الماك)."
+    "url": "https://github.com/nooralhakami/noor-idm-updates/releases/download/v1.1.2/NOOR-IDM-mac.zip",
+    "sha256": "c5f4a3f6fcc15dcf1f72ebe32e01806220258207d1176acfe51cfdc33b17b892",
+    "notes": "• أدوات تحميل الفيديو (yt-dlp وffmpeg) صارت داخل التطبيق، فيعمل تحميل يوتيوب على أي جهاز ماك دون تثبيت شيء."
   },
   "windows": {
     "version": "1.1.1",
