@@ -1,24 +1,24 @@
 {
   "android": {
-    "version_code": 3,
-    "version_name": "1.1.1",
+    "version_code": 4,
+    "version_name": "1.2.0",
     "min_version_code": 2,
-    "url": "https://github.com/nooralhakami/noor-idm-updates/releases/download/v1.1.1/NOOR-IDM-Android.apk",
-    "sha256": "770da74b1d13442865b2ba9f5f5bd8fcde718d9ac91bd2320e8a175f17cf90fb",
-    "notes": "• زر «البحث عن تحديثات» و«مشاركة التطبيق» في الإعدادات.\n• إصلاح تعارض عند الضغط على التحديث مرتين (الماك)."
+    "url": "https://github.com/nooralhakami/noor-idm-updates/releases/download/v1.2.0/NOOR-IDM-Android.apk",
+    "sha256": "7114cc5bbe3557b7939b768b4beec6364f5a1213ad45aa66bf6c62064de420f1",
+    "notes": "• إعادة تصميم واجهة التطبيق والمشغّل السينمائي الكامل.\n• تحكم كامل في قوائم تشغيل يوتيوب مع المشاهدة المباشرة وتبديل جودة العرض داخل المشغّل.\n• نافذة مصغّرة (PiP) سلسة ووضع «♪ موسيقى» (صوت فقط بالخلفية) والتحميل دون مغادرة صفحة يوتيوب على الأندرويد والماك والويندوز.\n• ترقية إضافة المتصفح v2.8.1: زر تحميل ذكي خارج الفيديو، التقاط بطاقات يوتيوب ومواقع الرفع عند المرور، وتشغيل التطبيق تلقائيًا حتى وهو مغلق.\n• تحسينات أمان وأداء شاملة لـ Windows 10/11 (64-bit) وmacOS وAndroid."
   },
   "mac": {
-    "version": "1.1.2",
+    "version": "1.2.0",
     "min_version": "0.0.0",
-    "url": "https://github.com/nooralhakami/noor-idm-updates/releases/download/v1.1.2/NOOR-IDM-mac.zip",
-    "sha256": "c5f4a3f6fcc15dcf1f72ebe32e01806220258207d1176acfe51cfdc33b17b892",
-    "notes": "• أدوات تحميل الفيديو (yt-dlp وffmpeg) صارت داخل التطبيق، فيعمل تحميل يوتيوب على أي جهاز ماك دون تثبيت شيء."
+    "url": "https://github.com/nooralhakami/noor-idm-updates/releases/download/v1.2.0/NOOR-IDM-mac.zip",
+    "sha256": "5c1d8ece7da2c1ad4642a36637298d0a62dd54aa81f35e97a435750bba5312c0",
+    "notes": "• إعادة تصميم واجهة التطبيق والمشغّل السينمائي الكامل.\n• تحكم كامل في قوائم تشغيل يوتيوب مع المشاهدة المباشرة وتبديل جودة العرض داخل المشغّل.\n• نافذة مصغّرة (PiP) سلسة ووضع «♪ موسيقى» (صوت فقط بالخلفية) والتحميل دون مغادرة صفحة يوتيوب على الأندرويد والماك والويندوز.\n• ترقية إضافة المتصفح v2.8.1: زر تحميل ذكي خارج الفيديو، التقاط بطاقات يوتيوب ومواقع الرفع عند المرور، وتشغيل التطبيق تلقائيًا حتى وهو مغلق.\n• تحسينات أمان وأداء شاملة لـ Windows 10/11 (64-bit) وmacOS وAndroid."
   },
   "windows": {
-    "version": "1.1.1",
+    "version": "1.2.0",
     "min_version": "0.0.0",
-    "url": "https://github.com/nooralhakami/noor-idm-updates/releases/download/v1.1.1/NOOR-IDM-Windows-Setup.exe",
-    "sha256": "f3b5ec6741e409074c3ad3fca4084b4a0b930906e0172eb660d898bed075ddfb",
-    "notes": "• أول نسخة للويندوز: مثبّت بالعربية بلا صلاحيات مدير، ومعه yt-dlp وffmpeg.\n• البحث عن تحديثات ومشاركة التطبيق من الإعدادات."
+    "url": "https://github.com/nooralhakami/noor-idm-updates/releases/download/v1.2.0/NOOR-IDM-Windows-Setup.exe",
+    "sha256": "7bd25dcd105c7ccfb2d0ba0a0e9de323b14afce9f9cb5629666987ca2af9b245",
+    "notes": "• إعادة تصميم واجهة التطبيق والمشغّل السينمائي الكامل.\n• تحكم كامل في قوائم تشغيل يوتيوب مع المشاهدة المباشرة وتبديل جودة العرض داخل المشغّل.\n• نافذة مصغّرة (PiP) سلسة ووضع «♪ موسيقى» (صوت فقط بالخلفية) والتحميل دون مغادرة صفحة يوتيوب على الأندرويد والماك والويندوز.\n• ترقية إضافة المتصفح v2.8.1: زر تحميل ذكي خارج الفيديو، التقاط بطاقات يوتيوب ومواقع الرفع عند المرور، وتشغيل التطبيق تلقائيًا حتى وهو مغلق.\n• تحسينات أمان وأداء شاملة لـ Windows 10/11 (64-bit) وmacOS وAndroid."
   }
 }
