@@ -20,5 +20,19 @@
     "url": "https://github.com/nooralhakami/noor-idm-updates/releases/download/v1.2.4/NOOR-IDM-Windows-Setup.exe",
     "sha256": "4bab2107a33b7ef0641d02ab4a1646f9e5b44cb1f36e32f1978a7d4d5e5c8f29",
     "notes": "• إضافة NOOR IDM Integration متاحة الآن على متجر Edge، والتطبيق يسجّلها تلقائيًا في Edge.\n• دليل التثبيت والربط اليدوي لـ Chrome وBrave في تبويب «إضافة المتصفح»: مسار المجلد والخطوات ونسخ الرمز بضغطة.\n• إرشاد واضح في نافذة الإضافة للربط اليدوي عند عدم اتصالها بالتطبيق."
+  },
+  "linux": {
+    "version": "1.2.4",
+    "min_version": "0.0.0",
+    "url": "https://github.com/nooralhakami/noor-idm-updates/releases/download/v1.2.4/NOOR-IDM-Linux-amd64.deb",
+    "sha256": "551066dbeb5ee6ec801ab37336a5f1123e8ef3f70993a91ba7135bdbbce288fb",
+    "appimage_url": "https://github.com/nooralhakami/noor-idm-updates/releases/download/v1.2.4/NOOR-IDM-Linux-amd64.AppImage",
+    "appimage_sha256": "52fa55a2e89782397c50f4371732e41aa8daac3215c2f5ae17dcbccbfbf94e09",
+    "vps_x86_64_url": "https://github.com/nooralhakami/noor-idm-updates/releases/download/v1.2.4/noor-idm-linux-x86_64-headless.tar.gz",
+    "vps_x86_64_sha256": "ac7b222620ff3b6cd3e2dbce033b24ddbd91828060c1735627a567645221d66e",
+    "vps_aarch64_url": "https://github.com/nooralhakami/noor-idm-updates/releases/download/v1.2.4/noor-idm-linux-aarch64-headless.tar.gz",
+    "vps_aarch64_sha256": "e1433bc7f27d6583e252183a8f3e9fb8604fd4abfbfe8d3f721571504d2049d6",
+    "install_script_url": "https://noor-idm.netlify.app/install-linux.sh",
+    "notes": "• نسخة Linux للخوادم (VPS Headless) لمعماريتي x86_64 وARM64 مع خادم MCP مدمج (21 أداة) وواجهة CLI كاملة (--json).\n• بحث YouTube وقص ودمج المقاطع والانتظار التلقائي لإرجاع مسار الملف الجاهز للمونتاج، مع دعم cookies.txt وبروكسي اختياري.\n• نسخة Linux لسطح المكتب (.deb و.AppImage) مع دعم الحافظة ومنتقي المجلدات وسلة المهملات."
   }
 }
